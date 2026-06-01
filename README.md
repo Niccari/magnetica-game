@@ -1,5 +1,7 @@
 # Magnetica
 
+![in-game screenshot](docs/preview.jpg)
+
 A magnetic-field puzzle game runs on your web browser. Guide the ball to the goal using magnetic attraction and repulsion, and race for the fastest clear time.
 
 ## Gameplay
