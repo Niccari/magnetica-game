@@ -1,0 +1,65 @@
+{
+  "id": 17,
+  "name": "Stage 13",
+  "size": "L",
+  "isTutorial": false,
+  "ballStart": {
+    "x": 80,
+    "y": 80
+  },
+  "ballCharge": -1,
+  "goal": {
+    "x": 880,
+    "y": 1200,
+    "radius": 26
+  },
+  "magnets": [
+    { "x": 480, "y": 640, "charge": 1 },
+    { "x": 200, "y": 320, "charge": -1 },
+    { "x": 760, "y": 960, "charge": -1 }
+  ],
+  "holes": [
+    { "x": 240, "y": 560, "radius": 22 },
+    { "x": 720, "y": 560, "radius": 22 },
+    { "x": 240, "y": 960, "radius": 22 },
+    { "x": 720, "y": 320, "radius": 22 },
+    { "x": 480, "y": 1100, "radius": 22 },
+    { "x": 480, "y": 200, "radius": 22 },
+    { "x": 920, "y": 200, "radius": 22 },
+    { "x": 920, "y": 400, "radius": 22 },
+    { "x": 920, "y": 600, "radius": 22 },
+    { "x": 920, "y": 800, "radius": 22 }
+  ],
+  "reflectors": [
+    { "x1": 0, "y1": 400, "x2": 80, "y2": 400 },
+    { "x1": 160, "y1": 400, "x2": 380, "y2": 400 },
+    { "x1": 580, "y1": 880, "x2": 820, "y2": 880 },
+    { "x1": 300, "y1": 760, "x2": 660, "y2": 760 },
+    { "x1": 300, "y1": 200, "x2": 660, "y2": 200 },
+    { "x1": 800, "y1": 1100, "x2": 960, "y2": 1100 }
+  ],
+  "movingMagnets": [
+    {
+      "cx": 480,
+      "cy": 320,
+      "charge": -1,
+      "pattern": "ellipse",
+      "amplitudeX": 160,
+      "amplitudeY": 120,
+      "omega": 1.0,
+      "phase": 0
+    },
+    {
+      "cx": 480,
+      "cy": 960,
+      "charge": 1,
+      "pattern": "linear",
+      "amplitudeX": 0,
+      "amplitudeY": 100,
+      "omega": 2.0,
+      "phase": 1.57
+    }
+  ],
+  "guideLine": null,
+  "tutorialText": null
+}

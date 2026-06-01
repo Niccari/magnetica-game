@@ -1,0 +1,19 @@
+{
+  "id": 4,
+  "name": "チュートリアル4: 自力で攻略",
+  "size": "S",
+  "isTutorial": true,
+  "ballStart": { "x": 80, "y": 560 },
+  "ballCharge": 1,
+  "goal": { "x": 400, "y": 80, "radius": 30 },
+  "magnets": [
+    { "x": 160, "y": 320, "charge": -1 },
+    { "x": 360, "y": 240, "charge": 1 }
+  ],
+  "holes": [{ "x": 280, "y": 400, "radius": 24 }],
+  "reflectors": [],
+  "movingMagnets": [],
+  "globalField": null,
+  "guideLine": null,
+  "tutorialText": null
+}

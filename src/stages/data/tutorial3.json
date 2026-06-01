@@ -1,0 +1,24 @@
+{
+  "id": 3,
+  "name": "チュートリアル3: 穴に注意",
+  "size": "S",
+  "isTutorial": true,
+  "ballStart": { "x": 80, "y": 560 },
+  "ballCharge": 1,
+  "goal": { "x": 400, "y": 80, "radius": 30 },
+  "magnets": [{ "x": 360, "y": 360, "charge": -1 }],
+  "holes": [
+    { "x": 240, "y": 400, "radius": 24 },
+    { "x": 160, "y": 280, "radius": 24 }
+  ],
+  "reflectors": [],
+  "movingMagnets": [],
+  "globalField": null,
+  "guideLine": [
+    { "x": 80, "y": 560 },
+    { "x": 120, "y": 460 },
+    { "x": 300, "y": 300 },
+    { "x": 400, "y": 80 }
+  ],
+  "tutorialText": null
+}

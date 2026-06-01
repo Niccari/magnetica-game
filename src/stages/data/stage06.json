@@ -1,0 +1,45 @@
+{
+  "id": 10,
+  "name": "Stage 6",
+  "size": "M",
+  "isTutorial": false,
+  "ballStart": {
+    "x": 80,
+    "y": 320
+  },
+  "ballCharge": -1,
+  "goal": {
+    "x": 880,
+    "y": 320,
+    "radius": 26
+  },
+  "magnets": [
+    { "x": 300, "y": 160, "charge": 1 },
+    { "x": 680, "y": 480, "charge": 1 },
+    { "x": 880, "y": 160, "charge": 1 }
+  ],
+  "holes": [
+    { "x": 480, "y": 160, "radius": 22 },
+    { "x": 480, "y": 480, "radius": 22 },
+    { "x": 200, "y": 480, "radius": 20 },
+    { "x": 760, "y": 160, "radius": 20 }
+  ],
+  "reflectors": [
+    { "x1": 160, "y1": 320, "x2": 380, "y2": 160 },
+    { "x1": 600, "y1": 480, "x2": 820, "y2": 320 }
+  ],
+  "movingMagnets": [
+    {
+      "cx": 480,
+      "cy": 320,
+      "charge": -1,
+      "pattern": "ellipse",
+      "amplitudeX": 120,
+      "amplitudeY": 80,
+      "omega": 1.5,
+      "phase": 0
+    }
+  ],
+  "guideLine": null,
+  "tutorialText": null
+}

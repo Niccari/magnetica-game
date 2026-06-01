@@ -1,0 +1,21 @@
+{
+  "id": 1,
+  "name": "チュートリアル1: 磁石の引力",
+  "size": "S",
+  "isTutorial": true,
+  "ballStart": { "x": 80, "y": 520 },
+  "ballCharge": 1,
+  "goal": { "x": 400, "y": 120, "radius": 30 },
+  "magnets": [{ "x": 240, "y": 320, "charge": -1 }],
+  "holes": [],
+  "reflectors": [],
+  "movingMagnets": [],
+  "globalField": null,
+  "guideLine": [
+    { "x": 80, "y": 520 },
+    { "x": 200, "y": 350 },
+    { "x": 320, "y": 200 },
+    { "x": 400, "y": 120 }
+  ],
+  "tutorialText": null
+}

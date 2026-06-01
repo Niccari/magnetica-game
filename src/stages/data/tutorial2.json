@@ -1,0 +1,24 @@
+{
+  "id": 2,
+  "name": "チュートリアル2: 極性の切替",
+  "size": "S",
+  "isTutorial": true,
+  "ballStart": { "x": 240, "y": 560 },
+  "ballCharge": 1,
+  "goal": { "x": 240, "y": 80, "radius": 30 },
+  "magnets": [
+    { "x": 120, "y": 320, "charge": 1 },
+    { "x": 360, "y": 320, "charge": 1 }
+  ],
+  "holes": [],
+  "reflectors": [],
+  "movingMagnets": [],
+  "globalField": null,
+  "guideLine": [
+    { "x": 240, "y": 560 },
+    { "x": 240, "y": 420 },
+    { "x": 240, "y": 200 },
+    { "x": 240, "y": 80 }
+  ],
+  "tutorialText": null
+}

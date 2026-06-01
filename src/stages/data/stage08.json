@@ -1,0 +1,44 @@
+{
+  "id": 12,
+  "name": "Stage 8",
+  "size": "M",
+  "isTutorial": false,
+  "ballStart": { "x": 80, "y": 320 },
+  "ballCharge": 1,
+  "goal": { "x": 880, "y": 320, "radius": 26 },
+  "magnets": [{ "x": 480, "y": 100, "charge": -1 }],
+  "holes": [
+    { "x": 300, "y": 500, "radius": 22 },
+    { "x": 480, "y": 320, "radius": 22 },
+    { "x": 680, "y": 200, "radius": 22 }
+  ],
+  "reflectors": [
+    { "x1": 200, "y1": 200, "x2": 400, "y2": 200 },
+    { "x1": 560, "y1": 440, "x2": 760, "y2": 440 },
+    { "x1": 760, "y1": 280, "x2": 760, "y2": 440 }
+  ],
+  "movingMagnets": [
+    {
+      "cx": 480,
+      "cy": 480,
+      "charge": 1,
+      "pattern": "linear",
+      "amplitudeX": 0,
+      "amplitudeY": 120,
+      "omega": 2.0,
+      "phase": 0
+    },
+    {
+      "cx": 700,
+      "cy": 320,
+      "charge": -1,
+      "pattern": "ellipse",
+      "amplitudeX": 100,
+      "amplitudeY": 60,
+      "omega": 1.0,
+      "phase": 0
+    }
+  ],
+  "guideLine": null,
+  "tutorialText": null
+}
