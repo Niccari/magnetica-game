@@ -37,7 +37,7 @@ describe("LaunchController.getAimVelocity", () => {
   // Helper to extract pointerdown / pointermove / pointerup handlers.
   const getHandler = (eventName: string) => {
     const calls = (scene.input.on as ReturnType<typeof vi.fn>).mock.calls;
-    const call = calls.find(([name]: [string]) => name === eventName);
+    const call = calls.find(([name]) => name === eventName);
     return call ? call[1].bind(call[2]) : null;
   };
 
