@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <!-- Metallic outer ring gradient -->
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9aaac8"/>
+      <stop offset="45%" stop-color="#5060a0"/>
+      <stop offset="100%" stop-color="#252840"/>
+    </linearGradient>
+
+    <!-- Dark navy background -->
+    <radialGradient id="bgGrad" cx="45%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#252e60"/>
+      <stop offset="100%" stop-color="#0d1020"/>
+    </radialGradient>
+
+    <!-- Blue magnet gradient -->
+    <radialGradient id="blueGrad" cx="33%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#6090f8"/>
+      <stop offset="100%" stop-color="#1030b8"/>
+    </radialGradient>
+
+    <!-- Red/orange magnet gradient -->
+    <radialGradient id="redGrad" cx="67%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#f07040"/>
+      <stop offset="100%" stop-color="#b81508"/>
+    </radialGradient>
+
+    <!-- Green goal gradient -->
+    <radialGradient id="greenGrad" cx="50%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#58cc58"/>
+      <stop offset="100%" stop-color="#1c6a24"/>
+    </radialGradient>
+
+    <!-- Clip to main circle -->
+    <clipPath id="mainClip">
+      <circle cx="250" cy="255" r="214"/>
+    </clipPath>
+  </defs>
+
+  <!-- Drop shadow -->
+  <circle cx="253" cy="260" r="232" fill="#101828" opacity="0.45"/>
+
+  <!-- Outer metallic ring -->
+  <circle cx="250" cy="255" r="230" fill="url(#metalGrad)"/>
+
+  <!-- White highlight ring (gives 3-D depth) -->
+  <circle cx="250" cy="255" r="222" fill="none" stroke="white" stroke-width="2.5" opacity="0.65"/>
+
+  <!-- Dark navy game board -->
+  <circle cx="250" cy="255" r="215" fill="url(#bgGrad)"/>
+
+  <!-- Magnetic field lines — simplified to 2 ellipse pairs -->
+  <g clip-path="url(#mainClip)" fill="none" stroke="white" stroke-width="0.9">
+    <!-- Inner tight pair -->
+    <ellipse cx="250" cy="255" rx="108" ry="70" opacity="0.30"/>
+    <ellipse cx="250" cy="255" rx="135" ry="98" opacity="0.25"/>
+    <!-- Outer wide pair -->
+    <ellipse cx="250" cy="255" rx="163" ry="130" opacity="0.20"/>
+    <ellipse cx="250" cy="255" rx="192" ry="160" opacity="0.16"/>
+  </g>
+
+  <!-- Blue positive magnet (left) -->
+  <circle cx="185" cy="255" r="88" fill="url(#blueGrad)"/>
+
+  <!-- Red/orange negative magnet (right) -->
+  <circle cx="315" cy="255" r="88" fill="url(#redGrad)"/>
+
+  <!-- Green goal — perfect circle centered at overlap point -->
+  <circle cx="250" cy="255" r="50" fill="url(#greenGrad)"/>
+
+  <!-- + symbol on blue magnet -->
+  <text x="183" y="255"
+        font-family="'Courier New',Courier,monospace"
+        font-size="46" font-weight="bold"
+        fill="white" text-anchor="middle" dominant-baseline="central">+</text>
+
+  <!-- GOAL label on green lens -->
+  <text x="250" y="258"
+        font-family="'Courier New',Courier,monospace"
+        font-size="9" font-weight="bold"
+        fill="white" text-anchor="middle" dominant-baseline="central"
+        letter-spacing="0.5">GOAL</text>
+
+  <!-- − symbol on red magnet -->
+  <text x="317" y="255"
+        font-family="'Courier New',Courier,monospace"
+        font-size="46" font-weight="bold"
+        fill="white" text-anchor="middle" dominant-baseline="central">−</text>
+
+  <!-- Yellow ball trajectory — sweeps in from upper-right, curves to goal -->
+  <path d="M 458 40 C 100 100 250 120 240 205"
+        fill="none" stroke="#f2c418" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
